@@ -3,3 +3,4 @@
 ![dpad-absolute-right2 - Copia](https://user-images.githubusercontent.com/101359626/196790168-0c6b24a0-62e0-4ebe-8f39-0fc4a29d913c.png)
 ![dpad-absolute-up2 - Copia](https://user-images.githubusercontent.com/101359626/196790169-d36a7f2e-4ae8-4b1a-b28e-824d8ab008ec.png)
 ![dpad-absolute-left2](https://user-images.githubusercontent.com/101359626/196790626-ef879a4b-2a13-4081-bdc9-7f6012b87e61.png)
+![dpad-absolute new 2](https://user-images.githubusercontent.com/101359626/196792597-a592e34d-8f35-477c-adff-b45c6fdc61e6.png)
