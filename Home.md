@@ -10,4 +10,6 @@ Welcome to the AirConsole wiki!
 ![btn_icon_player_stop](https://user-images.githubusercontent.com/101359626/198386319-767f615d-5029-4ed5-848b-0c167bcd4c67.png)
 ![Triangle](https://user-images.githubusercontent.com/101359626/198584264-6c03d9f8-1f08-4bf1-8c55-a9ab561a7d66.png)
 ![button_circle_1](https://user-images.githubusercontent.com/101359626/198584266-773b26bd-c345-4f3f-b783-8ef18d7e8f1f.png)
-![btn_icon_question](https://user-images.githubusercontent.com/101359626/198617767-9cc2d057-a2a2-4d4c-b176-f3c501a1f77d.png)
+![btn_icon_question](https://user-images.githubusercontent.com/101359626/198617767-
+![pause](https://user-images.githubusercontent.com/101359626/201125926-43e422eb-912d-47aa-a5ee-5b8ea2e7cf0c.png)
+9cc2d057-a2a2-4d4c-b176-f3c501a1f77d.png)
