@@ -20,3 +20,4 @@
 ![Icon_PictoIcon_Prev02](https://user-images.githubusercontent.com/101359626/203131222-35b25763-e6c2-4933-8d25-d68c8a825dae.png)
 ![back](https://user-images.githubusercontent.com/101359626/206449433-956fbe63-890c-4bd3-b526-6aeb425cbfa6.png)
 ![select](https://user-images.githubusercontent.com/101359626/206450669-91ccb7e9-c4cc-4b6f-b717-3706ba383813.png)
+![dpad-absolute](https://user-images.githubusercontent.com/101359626/206451732-309ffb44-9155-47b9-8041-9043eb41c4e9.png)
