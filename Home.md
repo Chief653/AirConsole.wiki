@@ -12,14 +12,9 @@ Welcome to the AirConsole wiki!
 ![button_circle_1](https://user-images.githubusercontent.com/101359626/198584266-773b26bd-c345-4f3f-b783-8ef18d7e8f1f.png)
 ![btn_icon_question](https://us
 ![icon_arrow_5](https://user-images.githubusercontent.com/101359626/206204878-e90d4222-4d70-4224-8335-a7dc2ddecf60.png)
-er-images.githubusercontent.com/101359626/198617767-
 ![pause](https://user-images.githubusercontent.com/101359626/201125926-43e422eb-912d-47aa-a5ee-5b8ea2e7cf0c.png)
-9cc2d057-a2a2-4d4c-b176-f3c501a1f77d.png)
 ![Icon_PictoIcon_Next02](https:/
 ![icon_arrow_6](https://user-images.githubusercontent.com/101359626/206204476-9ec1e6a3-f407-4ba4-8294-d16a2dbcb3cd.png)
 ![Frame_CardFrame03_Orange](https://user-images.githubusercontent.com/101359626/206444285-b7713b75-fb6e-4ecf-8faf-03935bf55b7b.png)
-![button-300-300](https://user-images.githubusercontent.com/101359626/206445659-4e73bff9-d636-4f1d-89e5-741c6db29d1c.png)
-
-/user-images.githubusercontent.com/101359626/203131205-f5c38fff-c926-4dda-a0c4-0f5a47e3228c.png)
 ![Icon_PictoIcon_Prev02](https://user-images.githubusercontent.com/101359626/203131222-35b25763-e6c2-4933-8d25-d68c8a825dae.png)
 
