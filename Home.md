@@ -14,7 +14,6 @@
 ![btn_icon_question](https://us
 ![icon_arrow_5](https://user-images.githubusercontent.com/101359626/206204878-e90d4222-4d70-4224-8335-a7dc2ddecf60.png)
 ![pause](https://user-images.githubusercontent.com/101359626/201125926-43e422eb-912d-47aa-a5ee-5b8ea2e7cf0c.png)
-![Icon_PictoIcon_Next02](https:/
 ![icon_arrow_6](https://user-images.githubusercontent.com/101359626/206204476-9ec1e6a3-f407-4ba4-8294-d16a2dbcb3cd.png)
 ![Frame_CardFrame03_Orange](https://user-images.githubusercontent.com/101359626/206444285-b7713b75-fb6e-4ecf-8faf-03935bf55b7b.png)
 ![Icon_PictoIcon_Prev02](https://user-images.githubusercontent.com/101359626/203131222-35b25763-e6c2-4933-8d25-d68c8a825dae.png)
@@ -25,4 +24,4 @@
 ![dpad-absolute-left2](https://user-images.githubusercontent.com/101359626/206455154-076e96d7-ba01-4025-9a10-33dc17342843.png)
 ![dpad-absolute-right2](https://user-images.githubusercontent.com/101359626/206455160-9bf20baf-81e1-4995-8ca0-25d0965fdf96.png)
 ![dpad-absolute-up2](https://user-images.githubusercontent.com/101359626/206455162-9ab39578-0658-4cd4-8e5c-ef7c0620d042.png)
-![btProcurado](https://user-images.githubusercontent.com/101359626/207393732-f05f421a-72aa-4c6e-ba50-d143acf4fb84.png)
+![icon_animal](https://user-images.githubusercontent.com/101359626/209668479-1b0694d6-9592-499a-aead-75b05c8d618f.png)
