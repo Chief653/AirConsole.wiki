@@ -23,6 +23,6 @@
 ![dpad-absolute-left2](https://user-images.githubusercontent.com/101359626/206455154-076e96d7-ba01-4025-9a10-33dc17342843.png)
 ![dpad-absolute-right2](https://user-images.githubusercontent.com/101359626/206455160-9bf20baf-81e1-4995-8ca0-25d0965fdf96.png)
 ![dpad-absolute-up2](https://user-images.githubusercontent.com/101359626/206455162-9ab39578-0658-4cd4-8e5c-ef7c0620d042.png)
-![icon_animal](https://user-images.githubusercontent.com/101359626/209680414-ee838177-64e4-46a5-b859-d9af80cab601.png)
 ![backmenu](https://user-images.githubusercontent.com/101359626/209714414-37139222-6689-437e-815d-0573ddf64400.png)
+![icon_animal_25](https://user-images.githubusercontent.com/101359626/209954699-e0dab1f7-e21d-4aff-ba71-cc9a217c7b82.png)
 
