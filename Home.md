@@ -25,4 +25,8 @@
 ![dpad-absolute-up2](https://user-images.githubusercontent.com/101359626/206455162-9ab39578-0658-4cd4-8e5c-ef7c0620d042.png)
 ![backmenu](https://user-images.githubusercontent.com/101359626/209714414-37139222-6689-437e-815d-0573ddf64400.png)
 ![icon_animal_25](https://user-images.githubusercontent.com/101359626/209954699-e0dab1f7-e21d-4aff-ba71-cc9a217c7b82.png)
-
+![Icon_Boxing Gloves](https://user-images.githubusercontent.com/101359626/212924031-a7646a08-296c-4d51-a01a-e76eb762e8c7.Png)
+![Icon_Clover](https://user-images.githubusercontent.com/101359626/212924036-2a9e78e5-2e51-4467-bddc-4a31a588e16f.Png)
+![Icon_Energy_Yellow](https://user-images.githubusercontent.com/101359626/212924040-1954ee2f-f3ad-4972-b5e2-934d99085060.Png)
+![Icon_Guild](https://user-images.githubusercontent.com/101359626/212924043-1c1503b0-8de1-4774-b73c-ea975fb76046.Png)
+![Icon_Mana](https://user-images.githubusercontent.com/101359626/212924044-65672151-9069-4f40-96d3-e136aaae9f29.Png)
