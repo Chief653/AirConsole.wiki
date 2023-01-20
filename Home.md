@@ -30,3 +30,8 @@
 ![Icon_Energy_Yellow](https://user-images.githubusercontent.com/101359626/212924040-1954ee2f-f3ad-4972-b5e2-934d99085060.Png)
 ![Icon_Guild](https://user-images.githubusercontent.com/101359626/212924043-1c1503b0-8de1-4774-b73c-ea975fb76046.Png)
 ![Icon_Mana](https://user-images.githubusercontent.com/101359626/212924044-65672151-9069-4f40-96d3-e136aaae9f29.Png)
+![bau](https://user-images.githubusercontent.com/101359626/213700174-9f2b60c5-15e2-45de-bdd1-1d5597e29ed5.png)
+![btn_icon_skull](https://user-images.githubusercontent.com/101359626/213700180-0272196c-d475-4ade-a5c3-c79a215a57fa.png)
+![sword](https://user-images.githubusercontent.com/101359626/213700181-5e2ff967-856e-426b-a9dd-e8bfca8e20f7.png)
+![icon_animal_15](https://user-images.githubusercontent.com/101359626/213700186-b432778f-0d06-4937-84f2-bdbcaf6b9a65.png)
+![volante](https://user-images.githubusercontent.com/101359626/213700188-e9ce5221-0d62-4c39-9b60-8e02d839abbb.png)
