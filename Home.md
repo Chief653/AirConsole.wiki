@@ -36,3 +36,4 @@
 ![icon_game_196](https://user-images.githubusercontent.com/101359626/214862426-2e3a78bc-1ae4-4689-b82f-d8f1056c6563.png)
 ![btn_icon_skull](https://user-images.githubusercontent.com/101359626/214862428-82fe029e-337f-4fcd-a20d-04686f5d82d5.png)
 ![btn_icon_sword_2](https://user-images.githubusercontent.com/101359626/214862430-cf6195bf-9696-47c2-b9eb-89ae116439c9.png)
+![pause](https://user-images.githubusercontent.com/101359626/218825270-62e4d61b-c5c0-483d-8adb-8ce9364dbca9.png)
