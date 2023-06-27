@@ -38,3 +38,4 @@
 ![btn_icon_sword_2](https://user-images.githubusercontent.com/101359626/214862430-cf6195bf-9696-47c2-b9eb-89ae116439c9.png)
 ![pause](https://user-images.githubusercontent.com/101359626/218825270-62e4d61b-c5c0-483d-8adb-8ce9364dbca9.png)
 ![assinatura](https://github.com/Chief653/AirConsole/assets/101359626/0b6e4324-aa3e-43c6-9134-bcaab75a77d8)
+![HOR-GRA](https://github.com/Chief653/AirConsole/assets/101359626/48d9dec5-4ad7-4642-bdd5-b293e9df5551)
